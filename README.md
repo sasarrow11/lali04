@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Lalith Kumar B</h1>
-<h3 align="center">AI/ML developer | Web Developer | Quick learner</h3>
+<h3 align="center">Frontend developer | Web Developer |</h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=lali04&label=Profile%20views&color=0e75b6&style=flat" alt="lali04" /> </p>
 
 
-- 🔭 I’m currently working on ➡️ Python Development  (Backend) and Web Development 
+- 🔭 I’m currently working as ➡️ Web Developer @ Riorix 
 
-- 🌱 I’m currently learning ➡️ Agentic AI,  AI/ML frameworks, Models
+- 🌱 I’ve hands on experience in building  ➡️ static website and E-commerce website 
 
-- 🤖 I’m looking to collaborate on ➡️ AI/ML,   Backend,  and   Web development
+- 🤖 I’ve deep dive into the E-commerce application ➡️ Shopify 🛍️
 
 - Have a look  ➡️ 👨‍💻[https://lali04.github.io/Portfolio/](https://lali04.github.io/Portfolio/)
 
